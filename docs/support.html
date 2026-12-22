@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>诵心支持</title>
+<link rel="stylesheet" href="legal.css">
+<style>
+  .nav {
+    margin: 0 0 14px;
+    font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
+    font-size: 13px;
+  }
+  .nav a { margin-right: 14px; }
+  .faq h3 { margin-top: 20px; }
+  .contact {
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--legal-accent) 8%, transparent);
+    border-left: 3px solid var(--legal-accent);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <article class="doc">
+    <p class="nav"><a href="index.html">诵心</a><a href="support.html">支持</a><a href="privacy.html">隐私政策</a><a href="terms.html">用户协议</a></p>
+    <h1>诵心支持</h1>
+    <p class="meta">更新日期：2026年12月22日</p>
+
+    <p class="lead">诵心是一款离线经典诵读工具：不要求注册账号，不连接服务器，录音与使用信息只保存在本机。下面是最常见的使用问题；如果仍无法解决，欢迎邮件联系。</p>
+
+    <div class="faq">
+      <h3>1. 第一次使用怎么开始？</h3>
+      <p>首次启动会先展示隐私与数据说明，阅读并同意后进入引导页。随后在「图书馆」里挑选经典加入书架，回到首页点「开始背诵」即可。背诵时请允许麦克风权限；识别与匹配全部在设备本地完成。</p>
+
+      <h3>2. 麦克风权限开了，但识别不准怎么办？</h3>
+      <p>请先确认没有戴耳机或外放音乐干扰，并在安静环境下朗读。App 内有「校准」入口，可按提示调整设备增益；古文生僻字、多音字与口音会影响识别，建议先正常朗读整句，不要逐字停顿。若仍然异常，请把设备型号、iOS 版本、材料名称和大致时间发邮件给我们。</p>
+
+      <h3>3. 录音和背诵记录保存在哪里？如何删除？</h3>
+      <p>录音、背诵记录、学习进度与设置都保存在本机 App 沙盒中。你可以在「我的 → 高级设置 → 录音管理」按类型和时间清理录音；在书架/档案室删除材料会联动清理关联录音；卸载 App 会删除本机全部数据。删除后不可恢复，建议先导出备份。</p>
+
+      <h3>4. 如何备份和恢复？</h3>
+      <p>在设置中导出 <code>.recitebackup</code> 备份文件，备份可能包含数据库与录音；文件去向由你选择，App 不会自动上传。恢复时在相同入口选择备份文件导入即可。开启系统文件共享后，也可以通过「文件」App 查看 App 文档目录中的录音与备份。</p>
+
+      <h3>5. 怎么添加桌面小组件？</h3>
+      <p>在 iPhone 桌面长按空白处 → 左上角「编辑」→「添加小组件」→ 搜索「诵心」→ 选择「诵心·今日」。小组件会展示今日进度、连胜和续背入口，点按可直接回到今日背诵。</p>
+
+      <h3>6. 可以导入自己的材料吗？</h3>
+      <p>可以。内置材料之外，诵心支持导入自己的文本材料；「AI 辅助导入」会生成一段提示词，你把它复制到外部大模型整理成 JSON 后，再粘贴回 App 校对、导入。App 本身不联网，也不会读取剪贴板。</p>
+
+      <h3>7. 支持哪些设备？</h3>
+      <p>当前版本面向 iPhone，要求 iOS 17 或更高版本。iPad 暂未做原生适配，会以兼容模式运行；界面可能不是最佳比例，但不影响核心背诵功能。</p>
+
+      <h3>8. 为什么首次进入背诵要等几秒？</h3>
+      <p>诵心把语音识别模型随 App 一起安装在本地，首次加载需要把模型读入内存；设备较旧或存储紧张时会稍慢。加载完成后，后续背诵会明显更快。</p>
+
+      <h3>9. 你们会收集我的数据吗？</h3>
+      <p>不会。诵心没有账号体系，不接入广告、第三方统计或追踪 SDK；麦克风、录音、背诵记录都只在本机处理。完整说明见 <a href="privacy.html">《隐私政策》</a>。</p>
+    </div>
+
+    <h2>联系支持</h2>
+    <div class="contact">
+      <p>邮件：<a href="mailto:AwakeningGoshawk@gmail.com?subject=%E8%AF%B5%E5%BF%83%E4%BD%BF%E7%94%A8%E5%8F%8D%E9%A6%88">AwakeningGoshawk@gmail.com</a></p>
+      <p>为便于定位问题，请尽量附上：设备型号、iOS 版本、App 版本（「我的 → 关于诵心」可见）、问题发生步骤和截图。我们通常会在看到邮件后尽快回复。</p>
+    </div>
+
+    <p class="foot">诵心 · 口而诵，心而惟</p>
+  </article>
+</div>
+</body>
+</html>
